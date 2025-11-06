@@ -1,0 +1,243 @@
+/*-----titulo------*/
+header{
+    display: flex;
+    justify-content: center;
+    background-image: linear-gradient(rgb(215, 217, 253),  rgb(183, 208, 255));
+}
+/*-----contenido-------*/
+body{
+    background-color:rgb(245, 231, 209);
+    margin: 0;
+}
+/*------tituloprimercuadro------*/
+.Musica{
+    height: 20px;
+    padding: 0;
+    text-align: center;
+    font-size: 2.3em;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+/*-------espacioenblancoizquierdoprimerfila-------*/
+.primero{
+    width: 30% ;
+    height: 650px;
+    margin: auto;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    color: rgb(255, 255, 255);
+    align-content: flex-end;
+    justify-content: flex-end;
+}
+/*-------espacioenblancoderechoprimerfila-------*/
+.tercero{
+    width: 30% ;
+    height: 650px;
+    margin: auto;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    color: rgb(255, 255, 255);
+    align-content: flex-end;
+    justify-content: flex-start;
+}
+/*-------lineaconelprimercuadro-------*/
+.uno{
+    width: 100%;
+    height: 900px;
+    background-color:rgb(183, 208, 255);
+    display: flex;
+}
+/*-------cuadroprimerfilacontexto-------*/
+.segundo{
+    width: 30% ;
+    height: 660px;
+    margin: auto;
+    background-color: rgb(51, 48, 112);
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    color: rgb(255, 255, 255);
+}  
+/*-------espaciocontodaslaspaginas-------*/
+nav{
+    width: 100%;
+    height: 90px;
+    background-color:rgb(183, 208, 255);
+    text-align: right;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+/*-------listadepaginasenlazadas-------*/
+#menuprincipal{
+    background-color:rgb(51, 48, 112);
+    width: 150px;
+    color:rgb(99, 111, 122);
+    display: flex;
+    margin: 20px;
+    box-shadow: 6px 6px 9px rgb(51, 48, 112);
+    height: 50px;
+    text-align: center;
+    align-items: center;
+    border-radius: 10%;
+    justify-content: center;
+}
+/*-------característicasdelaspaginasenlazadas-------*/
+#menuprincipal:hover{
+    background-color: rgb(51, 48, 112);
+    width: 150px;
+    height: 50px;
+}
+/*-------ordenyubicacióndelaspaginasenlazadas-------*/
+ul{
+    display: flex;
+    color:aliceblue;
+}
+/*-------caracteristicasprincipalesdelosrecuadrosconlinks-------*/
+a{
+    text-decoration: none;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    border: none;
+    background-color: rgb(51, 48, 112);
+    height: 50px;
+    width: 150px;
+    border-radius: 10%;
+    font-family: "Ubuntu", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}  
+/*-------característicasespecíficastítuloprincipal-------*/
+h1{
+    text-align: center;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    font-size: 3.5em;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+/*-------definiciónsociales-------*/
+.definicion{
+    border-radius: 300px;
+    margin: 50px;
+    text-align: center;
+    font-size: 1.5em;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+/*-------segundafila-------*/
+.dos{
+    width: 100%;
+    height: 900px;
+    background-color:rgb(183, 208, 255);
+    display: flex;
+
+}
+/*-------contenidoprimercuadrosegundafila-------*/
+.primero2{
+    width: 30% ;
+    height: 660px;
+    margin: auto;
+    background-color: rgb(51, 48, 112);
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    color: rgb(255, 255, 255);  
+}
+/*-------característicasdelaimagensegundafila-------*/
+.segundo2{
+    width: 30% ;
+    height: 650px;
+    margin: auto;
+    border-radius: 100px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    color: rgb(255, 255, 255);  
+    align-content: space-around;
+
+}
+/*-------contenidotercercuadrosegundafila-------*/
+.tercero2{
+    width: 30% ;
+    height: 660px;
+    margin: auto;
+    background-color: rgb(51, 48, 112);
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    color: rgb(255, 255, 255);  
+    flex-direction: column;
+}
+/*-------característicasdelcontenidodelprimercuadrosegundafila-------*/
+.definicion2{
+    margin: 10px;
+    text-align: center;
+    font-size: 1.3em; 
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;   
+}
+/*-------tamañoflechas-------*/
+.abajo{
+    width:300px ;
+    height: 300px;
+}
+/*-------característicasimagencentralsegundafila-------*/
+.niño{
+    align-items: center;
+}
+/*-------listaestablecidaeneltercercuadroseguntafila-------*/
+ul{   
+    font-size: 1.53em;
+    align-content: center;
+    margin: 10px;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style:normal;
+}
+/*-------titulotercercuadrosegundafila-------*/
+.Social{
+    height: 20px;
+    padding: 0;
+    margin: 15px;
+    text-align: center;
+    font-size: 2.3em;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+/*-------característicascontenidotercercuadrosegundafila-------*/
+.definicion3{
+    margin: 10px;
+    text-align: center;
+    font-size: 0.9em; 
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;   
+}

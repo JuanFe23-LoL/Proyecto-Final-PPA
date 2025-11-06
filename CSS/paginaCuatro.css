@@ -1,0 +1,176 @@
+/*------contenido------*/
+body{
+    background-color: rgb(224, 226, 219);
+}
+/*------títuloprincipal------*/
+h1{
+    font-size: 2.5em;
+    color: white;    
+    text-align: center;
+    display: flex;
+    width: 99%;
+    justify-content: center;
+}
+/*------característicasespecíficasdelfondodeltítulo------*/
+.cabeza{
+    text-align: center;
+    align-items: flex-start;
+    background-color: rgb(139, 38, 53);
+    height: 100px ;
+    display: flex;
+    justify-content: center;
+    font-family: "Ubuntu", sans-serif;
+
+}
+/*------paginasestablecidas------*/
+nav{
+    width: 100%;
+    height: 90px;
+    background-color: rgb(224, 226, 219);
+    text-align: right;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+}
+/*------característicasespecíficasdecadacuadrodelaspáginas------*/
+#menuprincipal{
+    background-color: rgb(139, 38, 53);
+    width: 150px;
+    color:rgb(99, 111, 122);
+    display: flex;
+    margin: 20px;
+    box-shadow: 6px 6px 9px rgb(139, 38, 53);
+    height: 50px;
+    text-align: center;
+    align-items: center;
+    border-radius: 10%;
+    justify-content: center;
+}
+/*------detallesdelascasillas------*/
+#menuprincipal:hover{
+    background-color: rgb(141, 39, 39);
+    width: 150px;
+    height: 50px;
+}
+/*------organizacióndelascasillas------*/
+ul{
+    display: flex;
+    color:aliceblue;
+}
+/*------complementosdelascaracterísticasvisuaesdelascasillas+------*/
+a{
+    text-decoration: none;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    border: none;
+    background-color: rgb(85, 22, 31);
+    height: 50px;
+    width: 150px;
+    border-radius: 10%;
+    font-family: "Ubuntu", sans-serif;
+}
+/*------filasdecadaactividad------*/
+main{
+    display: flex;
+    justify-content: space-evenly;
+}
+/*------primerconteneorprimerafila------*/
+.uno{
+    height: 350px;
+    width: 660px;
+    background-color: rgb(210, 212, 200);
+    margin: 10px;
+    border-radius: 30px;
+    font-size: 1.5em;
+    text-align: center;
+    font-family: "Ubuntu", sans-serif;
+}
+/*------primercontenedorsegundafiña------*/
+.dos{
+    height: 350px;
+    width: 660px;
+    background-color: rgb(210, 212, 200);
+    margin: 10px;
+    border-radius: 30px;
+    font-size: 1.5em;
+    text-align: center;
+    font-family: "Ubuntu", sans-serif;
+}
+/*------primercontenedortercerafila------*/
+.tres{
+    height: 350px;
+    width: 660px;
+    background-color: rgb(210, 212, 200);
+    margin: 10px;
+    border-radius: 30px;
+    font-size: 1.5em;
+    text-align: center;
+    font-family: "Ubuntu", sans-serif;
+}
+/*------primercontenedorcuartafila------*/
+.cuatro{
+    height: 350px;
+    width: 660px;
+    background-color: rgb(210, 212, 200);
+    margin: 10px;
+    border-radius: 30px;
+    font-size: 1.5em;
+    text-align: center;
+    font-family: "Ubuntu", sans-serif;
+}
+/*------tercercontenedordetodaslasfilas------*/
+.uno2{
+    height: 350px;
+    width: 350px;
+    background-color: rgb(210, 212, 200);
+    margin: 10px;
+    border-radius: 30px; 
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+  
+}
+/*------segundocontenedordetodaslasfilas------*/
+.uno3{
+    height: 350px;
+    width: 350px;
+    background-color: rgb(210, 212, 200);
+    margin: 10px;
+    border-radius: 30px; 
+    transition-timing-function: linear; 
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: flex-start;
+    align-items: center;
+    font-weight: 300;
+    font-style: normal;
+    font-family: "Ubuntu", sans-serif;
+}
+/*------animacióndeexpansiónderecuadro------*/
+.uno3:hover{
+    width: 500px;
+}
+/*------titulodelosdosprimerosconteneoresdecadafila------*/
+h2{
+    text-align: center;
+}
+/*------iconosdeloshimnos------*/
+.himnos{
+    display: flex;
+    align-items: center;
+}
+/*------funcionalidaddeenlacehacialoshimnos------*/
+#Zipa{
+    background-color:rgb(210, 212, 200);
+    align-items: center;
+}
+/*------característicasdetamañodelosiconos------*/
+.zipa{
+    width: 60px;
+    height: 100px;
+}
